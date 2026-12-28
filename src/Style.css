@@ -1,0 +1,87 @@
+:root {
+  --main-color: #a4ff98;
+  --dark-color: rgb(20, 28, 39);
+  --darker-color: rgb(7, 9, 12);
+  --light-color: rgb(219, 219, 219);
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    background-color: var(--dark-color);
+    color: var(--light-color);
+    margin: 0;  
+    overflow: hidden;  
+    height: 100vh;
+}
+
+main{
+    display:flex;
+    justify-content: center;
+    margin: 2rem;
+    min-height: 0;
+    flex: 1;
+    overflow-y:auto;
+}
+
+.simple-text{
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+}
+  
+.code-text{
+    font-family: "Google Sans Code", monospace;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings: "MONO" 1;
+}
+
+
+/* HEADER */
+.site-header {
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 1.5rem;
+    background-color: var(--darker-color);
+
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+    border-bottom-color: var(--main-color);
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: 800;
+    text-decoration: none;
+    color: var(--main-color);
+}
+
+.header-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.header-nav a {
+    text-decoration: none;
+    color: var(--light-color);
+}
+
+.header-nav a:hover {
+    color: var(--main-color);
+}
+/* HEADER */
+
+
+.code-container{
+    background-color: black;
+    background-repeat: repeat-y;
+    width: 100px;
+    height: 10000px;
+}
