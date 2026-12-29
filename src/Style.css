@@ -48,7 +48,7 @@ img#logo {
     max-height: 80px;
 } 
 .Bare {
-    width: 260px;
+    width: fit-content;
     background-color: #181818;
     border: 1px solid #008b07;
     padding: 0.5rem;
@@ -57,7 +57,6 @@ img#logo {
 
 .spacebar {
     width: 1rem;
-    background-color: #ff0000;
 }
 
 .text {
