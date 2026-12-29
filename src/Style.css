@@ -11,6 +11,7 @@ body {
 	color: #000;
 } 
 main {
+    display: flex;
 	margin: 0 1rem;
 }
 header {
@@ -46,6 +47,22 @@ img#logo {
     max-width: 80px;
     max-height: 80px;
 } 
+.Bare {
+    width: 260px;
+    background-color: #181818;
+    border: 1px solid #008b07;
+    padding: 0.5rem;
+    margin: 0.5rem 0;
+}
+
+.spacebar {
+    width: 1rem;
+    background-color: #ff0000;
+}
+
+.text {
+    flex : 1;
+}
 h1
 {
 	font-size: 1.8rem;
